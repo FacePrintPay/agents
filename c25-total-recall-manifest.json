@@ -1,0 +1,25 @@
+{
+  "repo": "FacePrintPay/agents",
+  "stack": [
+    ".html(5)",
+    ".json(4)",
+    ".md(3)",
+    ".yml(3)"
+  ],
+  "what_it_does": "Sovereign AI \u2014 agents | Constellation-25",
+  "file_count": 28,
+  "gh_pages_url": "https://faceprintpay.github.io/agents/",
+  "total_recall_matches": [
+    "recovered://ALL-FILES/downloads/files (2)/mnt/user-data/outputs/c25-sovereign-hub/projects/planetary-agents/README.md",
+    "recovered://ALL-FILES/internal_storage/Download/files (2)/mnt/user-data/outputs/c25-sovereign-hub/projects/planetary-agents/README.md",
+    "recovered://ALL-FILES/termux_home/agents/README.md",
+    "recovered://ALL-FILES/termux_home/c25-VERIFIED-BACKEND/d40f4_sovereign_recovery/corpus/corpus/build-agentic-software-w-coral-os-agents/README.md",
+    "recovered://ALL-FILES/termux_home/c25-VERIFIED-BACKEND/d40f4_sovereign_recovery/corpus/corpus/build-agentic-software-w-coral-os-agents/adding-custom-agents.md",
+    "recovered://ALL-FILES/termux_home/c25-VERIFIED-BACKEND/d40f4_sovereign_recovery/corpus/corpus/build-agentic-software-w-coral-os-agents/connecting-with-coral-studio.md",
+    "recovered://ALL-FILES/termux_home/c25-VERIFIED-BACKEND/d40f4_sovereign_recovery/corpus/corpus/build-agentic-software-w-coral-os-agents/docker-guide.md",
+    "recovered://ALL-FILES/termux_home/c25-VERIFIED-BACKEND/d40f4_sovereign_recovery/corpus/corpus/build-agentic-software-w-coral-os-agents/guide-list.md",
+    "recovered://ALL-FILES/termux_home/c25-VERIFIED-BACKEND/d40f4_sovereign_recovery/corpus/corpus/build-agentic-software-w-coral-os-agents/orchestration-registry.md",
+    "recovered://ALL-FILES/termux_home/c25-VERIFIED-BACKEND/d40f4_sovereign_recovery/corpus/corpus/build-agentic-software-w-coral-os-agents/running-coral-server.md"
+  ],
+  "synced_at": "2026-12-21T21:15:41.194680"
+}
